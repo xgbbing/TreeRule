@@ -1,0 +1,132 @@
+.rule-tree-container {
+  padding: 24px;
+  min-height: 100vh;
+  background: #f0f2f5;
+}
+
+.rule-tree-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding: 16px 24px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.rule-tree-header h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #262626;
+}
+
+.rule-tree-content {
+  background: #fff;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.rule-tree-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+.rule-tree-preview {
+  margin-top: 24px;
+  padding: 16px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.rule-tree-preview h4 {
+  margin: 0 0 12px 0;
+  font-size: 14px;
+  color: #8c8c8c;
+}
+
+.rule-tree-preview pre {
+  margin: 0;
+  padding: 12px;
+  background: #f5f5f5;
+  border-radius: 4px;
+  font-size: 12px;
+  max-height: 300px;
+  overflow: auto;
+}
+
+.indicator-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.indicator-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.indicator-wrapper .relation-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #1890ff;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.indicator-item {
+  display: flex;
+  align-items: center;
+  padding: 8px 12px;
+  background: #fafafa;
+  border-radius: 6px;
+  border: 1px solid #f0f0f0;
+}
+
+.indicator-item:hover {
+  border-color: #d9d9d9;
+  background: #fff;
+}
+
+.sub-rules-container {
+  padding-left: 16px;
+  border-left: 2px dashed #d9d9d9;
+}
+
+.sub-rule-wrapper {
+  position: relative;
+}
+
+.sub-rule-wrapper::before {
+  content: '';
+  position: absolute;
+  left: -16px;
+  top: 50%;
+  width: 14px;
+  height: 2px;
+  background: #d9d9d9;
+}
+
+.ant-card-head {
+  min-height: auto;
+  padding: 0 12px;
+}
+
+.ant-card-body {
+  padding: 12px;
+}
+
+.ant-card-head-title {
+  padding: 8px 0;
+}
+
+.ant-card-extra {
+  padding: 8px 0;
+}
