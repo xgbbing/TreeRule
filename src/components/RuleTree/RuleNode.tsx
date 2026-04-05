@@ -2,7 +2,8 @@ import React from 'react'
 import { Select, Button, Space, Card, Divider } from 'antd'
 import { PlusOutlined, BranchesOutlined, DeleteOutlined } from '@ant-design/icons'
 import type { SelectorRule, IndicatorDto, IndicatorDefinition } from '../../types'
-import { RelationType, RelationTypeLabels, createEmptyIndicatorDto, createEmptyRule } from '../../types'
+import { RelationType, RelationTypeLabels } from '../../types'
+import { createEmptyRule } from '../../mock/data'
 import IndicatorItem from './IndicatorItem'
 
 const { Option } = Select
